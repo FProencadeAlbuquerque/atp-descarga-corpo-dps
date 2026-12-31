@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pl4
+*.lis
+*.dbg
+*.tmp
